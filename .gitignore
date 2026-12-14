@@ -1,0 +1,6 @@
+*.asv
+*.m~
+*.mat
+slprj/
+.DS_Store
+Thumbs.db
