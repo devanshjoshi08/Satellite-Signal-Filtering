@@ -161,6 +161,6 @@ The full report is [here](report/ECE313_MiniProject2_Final_Report.pdf). It goes 
 
 ## Acknowledgments
 
-The project assignment, the mystery signal, and the plotting helper functions were provided by Dr. Brian Evans and Alice Liu.
+The project assignment, the mystery signal, and the plotting helper functions were provided by Dr. Brian Evans and TA Ms. Alice Liu.
 
 Built as part of ECE 313 at UT Austin.
